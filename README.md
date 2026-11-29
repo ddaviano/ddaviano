@@ -1,13 +1,15 @@
 <div align="center">
 
-> Small steps, every day.
+<img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dracula&quoteCategory=programming" alt="Quote" />
 
-<img src="https://img.shields.io/badge/LINUX-2E3440?style=for-the-badge&logo=linux&logoColor=D08770" alt="Linux" height="36" />
-<img src="https://img.shields.io/badge/C-2E3440?style=for-the-badge&logo=c&logoColor=D08770" alt="C" height="36" />
-<img src="https://img.shields.io/badge/PYTHON-2E3440?style=for-the-badge&logo=python&logoColor=D08770" alt="Python" height="36" />
+<br>
 
-<img src="https://img.shields.io/badge/CYBERSEC-2E3440?style=for-the-badge&logo=kalilinux&logoColor=D08770" alt="Cybersecurity" height="36" />
-<img src="https://img.shields.io/badge/REVERSING-2E3440?style=for-the-badge&logo=gnubash&logoColor=D08770" alt="Reverse Engineering" height="36" />
+<img src="https://img.shields.io/badge/LINUX-282A36?style=for-the-badge&logo=linux&logoColor=BD93F9" alt="Linux" height="36" />
+<img src="https://img.shields.io/badge/C-282A36?style=for-the-badge&logo=c&logoColor=BD93F9" alt="C" height="36" />
+<img src="https://img.shields.io/badge/PYTHON-282A36?style=for-the-badge&logo=python&logoColor=BD93F9" alt="Python" height="36" />
+
+<img src="https://img.shields.io/badge/CYBERSEC-282A36?style=for-the-badge&logo=kalilinux&logoColor=FF79C6" alt="Cybersecurity" height="36" />
+<img src="https://img.shields.io/badge/REVERSING-282A36?style=for-the-badge&logo=gnubash&logoColor=FF79C6" alt="Reverse Engineering" height="36" />
 
 <br>
 <br>
@@ -18,6 +20,6 @@
 
 <br>
 
-<img src="https://ghchart.rshah.org/BD93F9/ddaviano" alt="Contribution graph" width="90%" />
+<img src="./assets/activity.svg" alt="Activity graph" width="95%" />
 
 </div>
