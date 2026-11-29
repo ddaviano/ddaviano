@@ -2,8 +2,6 @@
 
 ![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=dark&font=Redressed)
 
-<br>
-
 <img src="https://img.shields.io/badge/LINUX-282A36?style=for-the-badge&logo=linux&logoColor=BD93F9" alt="Linux" height="36" />
 <img src="https://img.shields.io/badge/C-282A36?style=for-the-badge&logo=c&logoColor=BD93F9" alt="C" height="36" />
 <img src="https://img.shields.io/badge/PYTHON-282A36?style=for-the-badge&logo=python&logoColor=BD93F9" alt="Python" height="36" />
