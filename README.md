@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/C-282A36?style=for-the-badge&logo=c&logoColor=BD93F9" alt="C" height="36" />
 <img src="https://img.shields.io/badge/PYTHON-282A36?style=for-the-badge&logo=python&logoColor=BD93F9" alt="Python" height="36" />
 
-<img src="https://img.shields.io/badge/CYBERSEC-282A36?style=for-the-badge&logo=kalilinux&logoColor=FF79C6" alt="Cybersecurity" height="36" />
+<img src="https://img.shields.io/badge/CYBERSECURITY-282A36?style=for-the-badge&logo=kalilinux&logoColor=FF79C6" alt="Cybersecurity" height="36" />
 <img src="https://img.shields.io/badge/REVERSING-282A36?style=for-the-badge&logo=gnubash&logoColor=FF79C6" alt="Reverse Engineering" height="36" />
 
 <br>
