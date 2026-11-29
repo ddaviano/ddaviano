@@ -1,32 +1,34 @@
 <div align="center">
 
-<a href="https://github.com/ddaviano">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&italic=true&size=18&pause=1500&color=88C0D0&center=true&vCenter=true&width=500&lines=Stay+hungry%2C+stay+foolish.;%E2%80%94+Steve+Jobs" alt="Quote" />
-</a>
+𐃏 &nbsp; 𐃏 &nbsp; 𐃏
+
+# ΔΑΒΙΑΝΟ
+
+*Ἔργῳ, οὐ λόγῳ*  
+in deed, not in word
+
+𐃏 &nbsp; 𐃏 &nbsp; 𐃏
 
 <br>
 
-<a href="https://ddviano.pages.dev"><img src="https://img.shields.io/badge/Blog-2E3440?style=for-the-badge&logo=rss&logoColor=88C0D0" alt="Blog" /></a>
-<!-- <a href="https://github.com/t1eld?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2E3440?style=for-the-badge&logo=github&logoColor=88C0D0" alt="Repositories" /></a> -->
-
-</div>
+🏛️
 
 <br>
 
-<div align="center">
-
-| 📝 Latest Writing |
-|:---:|
-| <!-- BLOG-POST-LIST:START -->[Jalanin LLM Lokal di Fedora pakai Ollama](https://ddviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)<!-- BLOG-POST-LIST:END --> |
-
-</div>
+**Μηδὲν ἄγαν** · *nothing in excess*
 
 <br>
 
-<div align="center">
+[ **Blog** ](https://ddaviano.pages.dev) &nbsp;·&nbsp; [ **Repositories** ](https://github.com/ddaviano?tab=repositories)
 
-<a href="https://ddviano.pages.dev">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ddviano&theme=nord&hide_border=true&area=true&line=88C0D0&point=81A1C1&area_color=88C0D0&color=D8DEE9&title_color=88C0D0&custom_title=Acta%20non%20Verba's%20Contribution%20Graph" alt="Activity Graph" />
-</a>
+<br>
+
+<!-- BLOG-POST-LIST:START -->
+[Jalanin LLM Lokal di Fedora pakai Ollama](https://ddaviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)
+<!-- BLOG-POST-LIST:END -->
+
+<br>
+
+<sub>Α &nbsp;·&nbsp; Ω</sub>
 
 </div>
