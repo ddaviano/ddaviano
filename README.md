@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dracula&quoteCategory=programming" alt="Quote" />
+![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=dark&font=Redressed)
 
 <br>
 
@@ -15,11 +15,4 @@
 <br>
 
 **LATEST**: <!-- BLOG-POST-LIST:START -->
-[Jalanin LLM Lokal di Fedora pakai Ollama](https://ddviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)
-<!-- BLOG-POST-LIST:END -->
-
-<br>
-
-<img src="./assets/activity.svg" alt="Activity graph" width="95%" />
-
-</div>
+[Jal
