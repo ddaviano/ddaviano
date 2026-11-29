@@ -15,4 +15,7 @@
 <br>
 
 **LATEST**: <!-- BLOG-POST-LIST:START -->
-[Jal
+[Jalanin LLM Lokal di Fedora pakai Ollama](https://ddviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)
+<!-- BLOG-POST-LIST:END -->
+
+</div>
