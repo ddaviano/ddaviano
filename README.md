@@ -17,7 +17,7 @@
 
 | 📝 Latest Writing |
 |:---:|
-| <!-- BLOG-POST-LIST:START -->[Jalanin LLM Lokal di Fedora pakai Ollama](https://ddaviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)<!-- BLOG-POST-LIST:END --> |
+| <!-- BLOG-POST-LIST:START -->[Jalanin LLM Lokal di Fedora pakai Ollama](https://ddviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)<!-- BLOG-POST-LIST:END --> |
 
 </div>
 
