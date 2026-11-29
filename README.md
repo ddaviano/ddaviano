@@ -12,6 +12,12 @@
 &nbsp;
 <img src="https://img.shields.io/badge/PYTHON-2E3440?style=for-the-badge&logo=python&logoColor=D8DEE9" alt="Python" height="40" />
 
+<br>
+
+<img src="https://img.shields.io/badge/CYBERSECURITY-2E3440?style=for-the-badge&logo=kalilinux&logoColor=D8DEE9" alt="Cybersecurity" height="40" />
+&nbsp;
+<img src="https://img.shields.io/badge/REVERSE%20ENGINEERING-2E3440?style=for-the-badge&logo=gnubash&logoColor=D8DEE9" alt="Reverse Engineering" height="40" />
+
 · · ·
 
 [ **Writings** ](https://ddaviano.pages.dev) &nbsp;·&nbsp; [ **Works** ](https://github.com/ddaviano?tab=repositories)
