@@ -16,6 +16,6 @@
 [Jalanin LLM Lokal di Fedora pakai Ollama](https://ddaviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)
 <!-- BLOG-POST-LIST:END -->
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ddaviano&bg_color=0d1117&color=D8DEE9&line=D08770&point=88C0D0&area=true&area_color=D08770&hide_border=true&title_color=D8DEE9&custom_title=Nulla%20dies%20sine%20linea" alt="Activity graph" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ddviano&bg_color=0d1117&color=D8DEE9&line=D08770&point=88C0D0&area=true&area_color=D08770&hide_border=true&title_color=D8DEE9&custom_title=Nulla%20dies%20sine%20linea" alt="Activity graph" width="95%" />
 
 </div>
