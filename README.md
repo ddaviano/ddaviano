@@ -6,11 +6,11 @@
 
 · · ·
 
-<img src="https://img.shields.io/badge/-2E3440?style=flat-square&logo=linux&logoColor=D8DEE9" alt="Linux" height="200" />
+<img src="https://img.shields.io/badge/LINUX-2E3440?style=for-the-badge&logo=linux&logoColor=D8DEE9" alt="Linux" height="40" />
 &nbsp;
-<img src="https://img.shields.io/badge/-2E3440?style=flat-square&logo=c&logoColor=D8DEE9" alt="C" height="200" />
+<img src="https://img.shields.io/badge/C-2E3440?style=for-the-badge&logo=c&logoColor=D8DEE9" alt="C" height="40" />
 &nbsp;
-<img src="https://img.shields.io/badge/-2E3440?style=flat-square&logo=python&logoColor=D8DEE9" alt="Python" height="200" />
+<img src="https://img.shields.io/badge/PYTHON-2E3440?style=for-the-badge&logo=python&logoColor=D8DEE9" alt="Python" height="40" />
 
 · · ·
 
