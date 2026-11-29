@@ -1,6 +1,7 @@
 <div align="center">
 
-> Good is Lazy
+> [!CAUTION]
+> No
 
 <img src="https://img.shields.io/badge/LINUX-2E3440?style=for-the-badge&logo=linux&logoColor=D08770" alt="Linux" height="36" />
 <img src="https://img.shields.io/badge/C-2E3440?style=for-the-badge&logo=c&logoColor=D08770" alt="C" height="36" />
@@ -18,8 +19,6 @@
 <!-- BLOG-POST-LIST:START -->
 [Jalanin LLM Lokal di Fedora pakai Ollama](https://ddaviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)
 <!-- BLOG-POST-LIST:END -->
-
-*In deed, not in word*
 
 <sub>MMXXVI</sub>
 
