@@ -13,8 +13,6 @@
 <br>
 <br>
 
-**LATEST**: <!-- BLOG-POST-LIST:START -->
-[Jalanin LLM Lokal di Fedora pakai Ollama](https://ddviano.pages.dev/posts/ollama-di-fedora-llm-lokal/)
-<!-- BLOG-POST-LIST:END -->
+**LATEST**: <!-- BLOG-POST-LIST:START -->[Assembly x86_64 101: Menulis Kode Mesin hingga Membajaknya di Memori](https://ddaviano.pages.dev/posts/assembly-101/)<!-- BLOG-POST-LIST:END -->
 
 </div>
