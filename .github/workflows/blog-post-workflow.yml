@@ -17,6 +17,6 @@ jobs:
       - name: Pull in blog posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://t1eld.pages.dev/feed.xml"
+          feed_list: "https://ddaviano.pages.dev/feed.xml"
           max_post_count: 1
           template: '[$title]($url)'
