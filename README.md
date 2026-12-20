@@ -2,7 +2,7 @@
 
 ![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=dark&font=Redressed)
 
-Exploring **systems programming**, **cybersecurity**, and **AI engineering**—learning by building from the ground up.
+*Exploring **systems programming**, **cybersecurity**, and **AI engineering**—learning by building from the ground up.*
 
 <br>
 <br>
